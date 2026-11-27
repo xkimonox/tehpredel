@@ -47,7 +47,7 @@ svg{display:block}
 
 /* ===== КАРКАС ===== */
 .course{max-width:1180px;margin:0 auto;padding:34px 24px 90px;display:grid;grid-template-columns:296px minmax(0,1fr);gap:38px;align-items:start}
-@media(max-width:900px){.course{grid-template-columns:1fr;gap:22px;padding-top:22px}}
+@media(max-width:900px){.course{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:22px}}
 
 /* ===== САЙДБАР ===== */
 .side{position:sticky;top:86px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;max-height:calc(100vh - 110px);display:flex;flex-direction:column}
@@ -90,7 +90,7 @@ svg{display:block}
 .list li{display:flex;gap:10px;font-size:15px;line-height:1.55}
 .list li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:9px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:640px){.grid{grid-template-columns:1fr}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
 .gc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
 .gc b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
 .gc p{font-size:13.5px;color:var(--muted);line-height:1.5}
@@ -140,7 +140,7 @@ svg{display:block}
 .lc p{font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.4}
 /* Полки 5С */
 .shelves{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px}
-@media(max-width:640px){.shelves{grid-template-columns:1fr}}
+@media(max-width:640px){.shelves{grid-template-columns:minmax(0,1fr)}}
 .sh{border-radius:12px;padding:15px 17px;color:#fff;font-size:13.5px;line-height:1.45}
 .sh b{display:block;font-size:14.5px;margin-bottom:4px}
 .sh.g{background:linear-gradient(150deg,#159564,#0E7A51)}
@@ -278,7 +278,7 @@ svg{display:block}
 .w4 .w4-letter.on{fill:#fff}
 .w4 .w4-cent{fill:#fff;stroke:var(--line-d);stroke-width:2}
 .w4 .w4-cent-t{fill:var(--navy);font-size:13px;font-weight:800;letter-spacing:.08em;pointer-events:none}
-.w4-list{flex:1;min-width:230px;display:grid;gap:8px}
+.w4-list{flex:1;min-width:230px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .w4-item{padding:11px 15px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;
   transition:border-color .25s,background .25s,box-shadow .25s}
 .w4-item.on{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 4px 14px rgba(242,87,10,.1)}
@@ -326,7 +326,7 @@ svg{display:block}
 .net-svg .nd.dim text{fill:#B9C4CE;opacity:.7}
 
 /* --- Замена колеса: список операций --- */
-.wheel-ops{display:grid;gap:6px;transition:opacity .2s}
+.wheel-ops{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;transition:opacity .2s}
 .wop{display:flex;align-items:center;gap:12px;padding:9px 13px;border:1px solid var(--line);
   border-radius:9px;background:#fff;font-size:13.5px;color:var(--body);
   transition:opacity .35s,border-color .3s,background .3s,box-shadow .3s}
@@ -346,7 +346,7 @@ svg{display:block}
 
 /* --- Матрица рисков 10x10 --- */
 .rm-wrap{overflow-x:auto}
-.rm-grid{display:grid;gap:3px;min-width:360px}
+.rm-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;min-width:360px}
 .rm-row{display:grid;grid-template-columns:26px repeat(10,1fr);gap:3px;align-items:center}
 .rm-plabel{font-size:10px;font-weight:800;color:var(--muted);text-align:center}
 .rm-cell{aspect-ratio:1;border-radius:4px;cursor:pointer;border:none;transition:transform .15s var(--ease-out),box-shadow .15s}
@@ -413,11 +413,11 @@ svg{display:block}
   background:linear-gradient(90deg,#FF8A3D 0 30%,#4E7FBF 30% 70%,#33B3A5 70% 100%)}
 .bd-zone.wide.on{background:linear-gradient(135deg,#FF8A3D,#F2570A);border-color:transparent}
 .bd-zone.wide.on span{color:rgba(255,255,255,.85)}
-@media(max-width:720px){.bd{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.bd{grid-template-columns:1fr}}
+@media(max-width:720px){.bd{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.bd{grid-template-columns:minmax(0,1fr)}}
 
 /* --- 5 Почему: цепочка --- */
-.why-wrap{display:grid;gap:10px}
+.why-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 .why-stage{position:relative;padding:13px 16px 13px 18px;border:1px solid var(--line);border-radius:10px;background:#fff;
   animation:dg-rise .4s var(--ease-out) both}
 .why-stage .tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
@@ -443,8 +443,164 @@ svg{display:block}
 .abc-arr{align-self:center;color:#C9D4DE;display:grid;place-items:center}
 .abc-arr svg{width:20px;height:20px}
 @media(max-width:720px){
-  .abc{grid-template-columns:1fr;gap:8px}
+  .abc{grid-template-columns:minmax(0,1fr);gap:8px}
   .abc-arr svg{transform:rotate(90deg)}
+}
+
+/* ===== МОБИЛЬНАЯ АДАПТАЦИЯ (≤900 / ≤640) ===== */
+@media(max-width:900px){
+  .course{padding:18px 14px 60px;gap:14px}
+  /* Сайдбар: компактная закреплённая панель-чипы */
+  .side{position:sticky;top:56px;z-index:50;padding:10px 12px;border-radius:14px;
+    background:rgba(255,255,255,.94);backdrop-filter:blur(12px)}
+  .ring-row{padding-bottom:8px;margin-bottom:8px;gap:10px}
+  .ring{width:40px;height:40px}
+  .ring b{font-size:11px}
+  .ring-txt b{font-size:13px}
+  .ring-txt span{font-size:11.5px}
+  .mods-list{gap:6px;margin:0 -12px;padding:0 12px 4px;scrollbar-width:none}
+  .mods-list::-webkit-scrollbar{display:none}
+  .mods-list a{padding:7px 11px;font-size:12.5px;border-radius:9px;gap:8px}
+  .mods-list .st{width:20px;height:20px;font-size:10px;border-radius:6px}
+}
+@media(max-width:640px){
+  body{font-size:15.5px;overflow-x:clip}
+  /* Шапка */
+  .hdr-in{padding:0 14px;gap:10px;height:54px}
+  .logo{font-size:13.5px;gap:8px}
+  .logo .mark{width:26px;height:26px;font-size:10px;border-radius:7px}
+  .hdr-cta{padding:8px 12px;font-size:12.5px;border-radius:9px}
+  /* Контент */
+  .course{padding:14px 12px 50px}
+  .mod h1{font-size:25px}
+  .mod .lead{font-size:15px;margin-bottom:22px}
+  .blk{margin-bottom:20px}
+  .blk h2{font-size:18px;gap:8px}
+  .blk h2::before{width:5px;height:17px}
+  .mod p.p{font-size:14.5px}
+  .def{padding:14px 16px;font-size:14.5px;border-radius:10px}
+  .list li{font-size:14px}
+  .gc{padding:13px 15px}
+  .gc b{font-size:14px}
+  .gc p{font-size:13px}
+  .steps li{padding:0 0 15px 38px}
+  .steps li::before{width:25px;height:25px;font-size:12px;border-radius:8px}
+  .steps li::after{left:12px;top:29px}
+  .steps b{font-size:14px}
+  .steps p{font-size:13px}
+  .tbl{display:block;overflow-x:auto;font-size:12.5px;-webkit-overflow-scrolling:touch}
+  .tbl th{padding:9px 10px;font-size:11px}
+  .tbl td{padding:9px 10px}
+  .tbl tr td:first-child{white-space:normal}
+  .call{padding:12px 14px;font-size:13.5px;border-radius:10px}
+  .quote{padding:18px 16px;font-size:14.5px;border-radius:12px}
+  .quote::before{left:12px;font-size:40px}
+  .quote p,.quote small{padding-left:24px}
+  /* Видео */
+  .vid{padding:8px;border-radius:12px}
+  .vid video{border-radius:8px}
+  .vid .cap{font-size:12px;padding:9px 4px 2px}
+  /* Бары / буквы / полки */
+  .bars{padding:15px 14px;gap:10px}
+  .brow{grid-template-columns:70px 1fr auto;gap:8px}
+  .brow .bl{font-size:11.5px}
+  .brow b{font-size:12.5px}
+  .letters,.letters.f4{gap:8px}
+  .lc{padding:12px 13px}
+  .lc .L{width:30px;height:30px;font-size:15px;margin-bottom:7px}
+  .lc b{font-size:13px}
+  .lc p{font-size:11.5px}
+  .sh{padding:13px 15px;font-size:13px}
+  .chain li{padding:10px 13px;font-size:13.5px;gap:9px}
+  .chain .cn{width:23px;height:23px;font-size:11px}
+  .chips{gap:6px}
+  .chip{padding:7px 12px;font-size:12.5px}
+  .bignum{padding:15px 17px;gap:12px;border-radius:12px}
+  .bignum .n{font-size:32px}
+  .bignum p{font-size:13px}
+  /* Кнопки и навигация модуля */
+  .btn{padding:12px 18px;font-size:14px;border-radius:10px}
+  .mod-nav{gap:9px;margin-top:26px}
+  .mod-nav .spacer{display:none}
+  .mod-nav .btn{flex:1 1 44%;justify-content:center;text-align:center}
+  /* Квиз */
+  .quiz{padding:18px 14px;margin:26px 0 6px;border-radius:14px}
+  .quiz-h{gap:10px}
+  .quiz-h .q-ic{width:32px;height:32px}
+  .quiz-h b{font-size:15.5px}
+  .quiz-h span{font-size:11.5px}
+  .q{margin-top:14px;padding-top:14px}
+  .q .qq{font-size:14.5px;margin-bottom:9px}
+  .opt{padding:10px 12px;font-size:13.5px;gap:9px;border-radius:9px}
+  .opt .rd{width:18px;height:18px}
+  .q .why{padding-left:26px;font-size:12.5px}
+  .quiz-foot{gap:10px;margin-top:16px}
+  .quiz-res{font-size:13.5px}
+  /* Финал */
+  .final{padding:24px 18px;border-radius:16px}
+  .final p{font-size:14px}
+  .final .lock{padding:12px 16px;font-size:13.5px;border-radius:10px}
+  /* Схемы: общие */
+  .dg{padding:14px 13px;border-radius:12px}
+  .dg-cap{font-size:11.5px}
+  .dg-hint{font-size:11.5px;margin-bottom:12px}
+  .dg-info{padding:10px 12px;font-size:12.5px;margin-top:12px;gap:7px}
+  .dg-btn{padding:7px 13px;font-size:12px}
+  .dg-actions{gap:7px;margin-top:12px}
+  .dg-legend{gap:10px;font-size:11.5px;margin-top:10px}
+  /* Колёса PDCA/FAIR */
+  .w4{gap:14px;justify-content:center}
+  .w4 svg{width:170px;height:170px}
+  .w4-list{min-width:0;gap:6px}
+  .w4-item{padding:9px 12px}
+  .w4-item b{font-size:13px}
+  .w4-item span{font-size:12px}
+  /* ЛКС vs ТП */
+  .lks-bars{height:170px;max-width:58px}
+  .lks-num{font-size:13px}
+  .lks-total{font-size:12.5px;margin-top:12px}
+  /* Сетевая схема: масштабируется под экран без скролла */
+  .net-wrap{overflow:visible;padding-bottom:0}
+  .net-svg{min-width:0;width:100%}
+  .net-svg .ne-lb{font-size:14px}
+  /* Замена колеса */
+  .wheel-ops{gap:5px}
+  .wop{padding:8px 10px;gap:9px;font-size:12.5px;border-radius:8px}
+  .wop .wn{width:19px;height:19px;font-size:10px;border-radius:5px}
+  .wheel-total b{font-size:21px}
+  .wheel-total span{font-size:12px}
+  /* Матрица рисков: влезает без скролла */
+  .rm-wrap{overflow:visible}
+  .rm-grid{min-width:0;gap:2px}
+  .rm-row{grid-template-columns:20px repeat(10,1fr);gap:2px}
+  .rm-plabel{font-size:9px}
+  .rm-axis{min-width:0;grid-template-columns:20px repeat(10,1fr);gap:2px;margin-top:2px}
+  .rm-axis span{font-size:9px}
+  .rm-axis-name{min-width:0;font-size:10.5px;margin-top:6px}
+  .rm-legend{gap:8px;font-size:11px;margin-top:9px}
+  /* Временная линейка: сжимается под экран */
+  .rl{overflow:visible}
+  .rl-inner{min-width:0}
+  .rl-tick{font-size:9px}
+  .rl-tick::after{top:12px;height:5px}
+  .rl-scale{height:18px;margin-bottom:6px}
+  .rl-label{font-size:9.5px;margin-bottom:4px}
+  .rl-track{height:26px;border-radius:6px}
+  .rl-seg{font-size:9px;padding:0 2px}
+  .rl-row{margin-bottom:9px}
+  .rl-note{font-size:11px;margin-top:4px}
+  /* Доска / ABC / 5 почему */
+  .bd-zone{padding:11px 12px}
+  .bd-zone b{font-size:12px}
+  .bd-zone span{font-size:11px}
+  .bd-zone.wide{padding:12px 13px;gap:10px}
+  .abc-col{padding:13px 14px}
+  .abc-col .L{width:30px;height:30px;font-size:14px;margin-bottom:7px}
+  .abc-col b{font-size:13px}
+  .abc-col p{font-size:11.5px}
+  .why-stage{padding:11px 13px 11px 15px}
+  .why-stage p{font-size:12.5px}
+  .why-wrap{gap:8px}
 }
 
 @media (prefers-reduced-motion: reduce){
