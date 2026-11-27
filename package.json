@@ -1,0 +1,9 @@
+{
+  "name": "techpredel-course",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Обучающий курс «Технический предел» — одностраничное приложение для вставки в Тильду",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}
