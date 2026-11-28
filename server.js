@@ -31,10 +31,17 @@ const MIME = {
 };
 
 http.createServer((req, res) => {
-  let urlPath = decodeURIComponent(req.url.split("?")[0]);
+  let urlPath = decodeURIComponent(req.url.split("?")[0].split("#")[0]);
   if (urlPath === "/") urlPath = "/index.html";
-  const file = path.join(ROOT, path.normalize(urlPath));
+  let file = path.join(ROOT, path.normalize(urlPath));
   if (!file.startsWith(ROOT)) { res.writeHead(403); res.end(); return; }
+  // Чистые URL: /main -> /main/index.html, /course -> /course/index.html
+  if (!fs.existsSync(file) || !fs.statSync(file).isFile()) {
+    const asDir = path.join(file, "index.html");
+    const asHtml = file + ".html";
+    if (fs.existsSync(asDir)) file = asDir;
+    else if (fs.existsSync(asHtml)) file = asHtml;
+  }
   fs.stat(file, (err, st) => {
     if (err || !st.isFile()) { res.writeHead(404); res.end("Not found"); return; }
     const type = MIME[path.extname(file).toLowerCase()] || "application/octet-stream";
