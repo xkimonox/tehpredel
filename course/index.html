@@ -619,12 +619,13 @@ svg{display:block}
 /* ===== Фактура фона и типографика ===== */
 body{
   background:
-    url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.032'/%3E%3C/svg%3E"),
-    radial-gradient(rgba(12,33,64,.045) 1px,transparent 1.5px),
-    radial-gradient(1000px 520px at 88% -6%,rgba(255,106,19,.075),transparent 62%),
-    radial-gradient(900px 640px at -12% 108%,rgba(22,64,110,.085),transparent 62%),
+    url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.05'/%3E%3C/svg%3E"),
+    radial-gradient(rgba(12,33,64,.075) 1.2px,transparent 1.7px),
+    radial-gradient(1000px 520px at 88% -6%,rgba(255,106,19,.13),transparent 62%),
+    radial-gradient(900px 640px at -12% 108%,rgba(22,64,110,.14),transparent 62%),
+    radial-gradient(640px 460px at 102% 96%,rgba(51,179,165,.09),transparent 60%),
     var(--bg);
-  background-size:auto,26px 26px,auto,auto,auto;
+  background-size:auto,26px 26px,auto,auto,auto,auto;
   background-attachment:fixed;
   text-rendering:optimizeLegibility;
 }
@@ -634,9 +635,9 @@ h1,h2,h3{font-weight:800;text-wrap:balance}
 .btn{letter-spacing:.01em}
 .num{font-feature-settings:'tnum' 1,'lnum' 1}
 /* Зернистость на тёмных блоках */
-.final{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.05'/%3E%3C/svg%3E"),linear-gradient(150deg,#0A1B2E 0%,#123153 70%,#16406E 100%)}
-.quote,.bignum{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.05'/%3E%3C/svg%3E"),linear-gradient(150deg,#0A1B2E,#16406E)}
-.vid{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.05'/%3E%3C/svg%3E"),linear-gradient(150deg,#0A1B2E,#123153)}
+.final{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.07'/%3E%3C/svg%3E"),linear-gradient(150deg,#0A1B2E 0%,#123153 70%,#16406E 100%)}
+.quote,.bignum{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.07'/%3E%3C/svg%3E"),linear-gradient(150deg,#0A1B2E,#16406E)}
+.vid{background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='200'%20height='200'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.8'%20numOctaves='3'%20stitchTiles='stitch'/%3E%3CfeColorMatrix%20type='saturate'%20values='0'/%3E%3C/filter%3E%3Crect%20width='200'%20height='200'%20filter='url(%23n)'%20opacity='0.07'/%3E%3C/svg%3E"),linear-gradient(150deg,#0A1B2E,#123153)}
 .final,.quote,.bignum,.vid{background-size:200px,cover}
 </style>
 </head>
